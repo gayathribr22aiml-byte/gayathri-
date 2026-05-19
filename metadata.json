@@ -1,0 +1,13 @@
+{
+  "name": "Karunada-Kote Guide",
+  "description": "Legacy explorer for Karnataka's majestic forts. Features historical insights, guided maps, audio narration, and photo challenges.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Google Maps Integration",
+    "Audio Narration",
+    "Camera History Challenges"
+  ]
+}
